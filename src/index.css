@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 36% 9%;
+  --foreground: 210 40% 96%;
+  --card: 224 32% 12%;
+  --card-foreground: 210 40% 96%;
+  --muted: 222 24% 16%;
+  --muted-foreground: 215 20% 70%;
+  --border: 222 20% 24%;
+  --input: 222 20% 24%;
+  --ring: 190 95% 62%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e5eefb;
+  background:
+    radial-gradient(circle at top, rgba(34, 211, 238, 0.14), transparent 22%),
+    radial-gradient(circle at right, rgba(168, 85, 247, 0.12), transparent 24%),
+    linear-gradient(180deg, #09111f 0%, #0b1324 52%, #08101d 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    linear-gradient(rgba(87, 104, 134, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(87, 104, 134, 0.12) 1px, transparent 1px),
+    radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.16), transparent 16%),
+    radial-gradient(circle at 80% 10%, rgba(168, 85, 247, 0.14), transparent 18%),
+    linear-gradient(180deg, #07101c 0%, #0a1221 100%) fixed;
+  background-size:
+    36px 36px,
+    36px 36px,
+    auto,
+    auto,
+    auto;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
